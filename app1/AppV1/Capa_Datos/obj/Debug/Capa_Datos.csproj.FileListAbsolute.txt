@@ -1,0 +1,6 @@
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\Capa_Datos\obj\Debug\Capa_Datos.pdb

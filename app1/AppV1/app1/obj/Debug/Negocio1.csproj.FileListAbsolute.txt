@@ -1,0 +1,13 @@
+C:\Users\D16\Downloads\app1\app1\app1\bin\Debug\Negocio1.exe.config
+C:\Users\D16\Downloads\app1\app1\app1\bin\Debug\Negocio1.exe
+C:\Users\D16\Downloads\app1\app1\app1\bin\Debug\Negocio1.pdb
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.csproj.AssemblyReference.cache
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.FCliente.resources
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.FCostos.resources
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\app1.Form1.resources
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.FVenta.resources
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.Properties.Resources.resources
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.csproj.GenerateResource.cache
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.csproj.CoreCompileInputs.cache
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.exe
+C:\Users\D16\Downloads\app1\app1\app1\obj\Debug\Negocio1.pdb

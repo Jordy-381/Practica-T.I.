@@ -1,0 +1,17 @@
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\bin\Debug\Negocio1.exe.config
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\bin\Debug\Negocio1.exe
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\bin\Debug\Negocio1.pdb
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\bin\Debug\Capa_Datos.dll
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\bin\Debug\Capa_Datos.pdb
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.FCliente.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.FCostos.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\app1.Form1.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.FProductos.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.FVenta.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.Properties.Resources.resources
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Capa_Negocio.csproj.GenerateResource.cache
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.exe
+C:\Users\admin\Downloads\appv0 desac\app1\AppV1\app1\obj\Debug\Negocio1.pdb
